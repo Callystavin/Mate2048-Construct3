@@ -11,6 +11,9 @@ self.C3_GetObjectRefTable = function () {
 		C3.Plugins.LocalStorage,
 		C3.Behaviors.Tween,
 		C3.Plugins.System.Cnds.OnLayoutStart,
+		C3.Plugins.Touch.Cnds.OnTapGestureObject,
+		C3.Plugins.System.Acts.ResetGlobals,
+		C3.Plugins.System.Acts.GoToLayout,
 		C3.Plugins.Sprite.Acts.Destroy,
 		C3.Plugins.Sprite.Acts.SetVisible,
 		C3.Plugins.System.Cnds.For,
@@ -55,18 +58,16 @@ self.C3_GetObjectRefTable = function () {
 		C3.Plugins.System.Acts.StopLoop,
 		C3.Plugins.Sprite.Acts.SetEffectEnabled,
 		C3.Plugins.Text.Acts.SetPos,
+		C3.Plugins.Sprite.Acts.SetPos,
 		C3.Plugins.TiledBg.Acts.Destroy,
 		C3.Behaviors.Fade.Acts.StartFade,
 		C3.Plugins.Touch.Cnds.IsTouchingObject,
-		C3.Plugins.System.Acts.ResetGlobals,
 		C3.Plugins.System.Acts.RestartLayout,
-		C3.Plugins.System.Acts.GoToLayout,
 		C3.Plugins.LocalStorage.Acts.CheckItemExists,
 		C3.Plugins.LocalStorage.Cnds.OnItemExists,
 		C3.Plugins.LocalStorage.Exps.ItemValue,
 		C3.Plugins.Text.Acts.SetText,
-		C3.Plugins.LocalStorage.Acts.SetItem,
-		C3.Plugins.Touch.Cnds.OnTapGestureObject
+		C3.Plugins.LocalStorage.Acts.SetItem
 	];
 };
 self.C3_JsPropNameTable = [
